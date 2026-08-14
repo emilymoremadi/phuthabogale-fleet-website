@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Phuthabogale Fleet - Request a quote for truck transport, fuel supply or construction plant. Call +27 68 203 7786 or WhatsApp us.">
+  <title>Contact & Quote | Phuthabogale Fleet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="images/Phuthabogale_logo.jpeg" type="image/jpeg">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo">
+          <img src="images/Phuthabogale_logo.jpeg" alt="Phuthabogale Fleet Logo">
+          <div class="logo-text">
+            <span class="brand">PHUTHABOGALE</span>
+            <span class="tag">FLEET</span>
+          </div>
+        </a>
+        <button class="mobile-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="fleet.html">Fleet</a>
+          <a href="industries.html">Industries</a>
+          <a href="contact.html">Contact</a>
+          <div class="nav-cta">
+            <a href="contact.html#quote" class="btn btn-primary">Request a Quote</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>We’d love to hear from you. Reach out using the form, call, WhatsApp or visit us.</p>
+    </div>
+  </section>
+
+  <!-- Contact Info + Form + Map -->
+  <section class="section" style="padding-top:3.5rem; padding-bottom:3.5rem;">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+          <p class="contact-intro">We’d love to hear from you. Reach out using the form, call or drop by our office.</p>
+
+          <div class="contact-item">
+            <div class="contact-label">Address</div>
+            <div>100 Rooi-stinkhout, Pretoria, 0066, South Africa</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Phone</div>
+            <div><a href="tel:+27682037786">+27 68 203 7786</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Email</div>
+            <div><a href="mailto:phuthabogalefleet@gmail.com">phuthabogalefleet@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Hours</div>
+            <div>Mon–Fri: 8am–5pm<br>Sat: 8am–1pm</div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="name" name="Name" required placeholder="Your Name">
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="Email" required placeholder="Your Email">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="tel" id="phone" name="Phone" placeholder="Your Phone Number">
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" name="Subject" placeholder="Subject">
+            </div>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="Message" required placeholder="Your Message" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+        </form>
+
+        <div class="map-container contact-map">
+          <iframe 
+            src="https://maps.google.com/maps?q=100%20Rooi-stinkhout%2C%20Pretoria%2C%200066&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Phuthabogale Fleet Location - Pretoria">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote Form Section -->
+  <section class="section section-light" id="quote">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Lead Generation</span>
+        <h2 class="section-title">Request a Quote</h2>
+        <p class="section-subtitle">Tell us about your transport, fuel or plant requirement and we’ll respond promptly.</p>
+      </div>
+
+      <form class="contact-form quote-form" style="max-width:800px; margin:0 auto;">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="q-company">Company / Customer Name *</label>
+            <input type="text" id="q-company" name="Company" required>
+          </div>
+          <div class="form-group">
+            <label for="q-contact">Contact Person *</label>
+            <input type="text" id="q-contact" name="Contact Person" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="q-phone">Telephone *</label>
+            <input type="tel" id="q-phone" name="Telephone" required>
+          </div>
+          <div class="form-group">
+            <label for="q-email">Email *</label>
+            <input type="email" id="q-email" name="Email" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="q-service">Service Required *</label>
+          <select id="q-service" name="Service Required" required>
+            <option value="">Select a service...</option>
+            <option value="Truck Transport">Truck Transport (1–34 Ton)</option>
+            <option value="Furniture Delivery">Furniture Delivery</option>
+            <option value="Parcel Delivery">Parcel Delivery</option>
+            <option value="Pallet Transport">Pallet Transport</option>
+            <option value="Fuel Supply">Fuel Supply</option>
+            <option value="Construction Plant">Construction Plant / Equipment</option>
+            <option value="Other">Other / Multiple Services</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="q-pickup">Pickup Location</label>
+            <input type="text" id="q-pickup" name="Pickup Location" placeholder="City / Area">
+          </div>
+          <div class="form-group">
+            <label for="q-delivery">Delivery Location</label>
+            <input type="text" id="q-delivery" name="Delivery Location" placeholder="City / Area">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="q-cargo">Cargo Type / Description</label>
+            <input type="text" id="q-cargo" name="Cargo Type" placeholder="e.g. Furniture, pallets, excavator">
+          </div>
+          <div class="form-group">
+            <label for="q-weight">Estimated Weight / Tonnage</label>
+            <input type="text" id="q-weight" name="Estimated Weight" placeholder="e.g. 5 ton, 2 pallets">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="q-date">Preferred Date</label>
+          <input type="date" id="q-date" name="Preferred Date">
+        </div>
+        <div class="form-group">
+          <label for="q-notes">Additional Requirements</label>
+          <textarea id="q-notes" name="Additional Requirements" placeholder="Any special instructions, access notes, timing constraints..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Submit Quote Request</button>
+        <p style="text-align:center; margin-top:1rem; font-size:0.9rem; color:var(--mid-grey);">
+          Or simply call / WhatsApp <a href="tel:+27682037786" style="color:var(--navy); font-weight:600;">+27 68 203 7786</a>
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="images/Phuthabogale_logo.jpeg" alt="Phuthabogale Fleet" style="height:42px;">
+            <div class="logo-text">
+              <span class="brand">PHUTHABOGALE</span>
+              <span class="tag">FLEET</span>
+            </div>
+          </a>
+          <p>Moving what matters. Delivering excellence.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="fleet.html">Our Fleet</a>
+            <a href="industries.html">Industries</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <div class="footer-links">
+            <a href="services.html#transport">Truck Transport</a>
+            <a href="services.html#fuel">Fuel Supply</a>
+            <a href="services.html#plant">Construction Plant</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li><span>100 Rooi-stinkhout, Pretoria, 0066</span></li>
+            <li><a href="tel:+27682037786">+27 68 203 7786</a></li>
+            <li><a href="mailto:phuthabogalefleet@gmail.com">phuthabogalefleet@gmail.com</a></li>
+            <li><span>Mon–Fri: 8am–5pm · Sat: 8am–1pm</span></li>
+          </ul>
+        </div>
+      </div>
+<div class="footer-bottom">
+        <p>© 2020 Phuthabogale Pty Ltd. All rights reserved.</p>
+        <p>Reliable capacity. Professional service. Practical logistics.</p>
+      </div>
+    </div>
+  </footer>
+  <a href="https://wa.me/27682037786" class="float-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+<script src="js/main.js"></script>
+</body>
+</html>
